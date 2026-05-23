@@ -1,0 +1,8 @@
+The main contents of the the linux build are as follows
+- The cross compiler tools
+- The bootloader
+- The kernel
+- The application softwares that are used for specific application.
+
+
+
